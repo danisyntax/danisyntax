@@ -12,7 +12,6 @@ computer science student based in london, interested in software engineering, we
 ## technologies
 
 `javascript` `html` `css` `python` `git` `linux` `cloudflare`
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danisyntax&layout=compact&size_weight=0.5&count_weight=0.5)
 
 ## currently learning
 
